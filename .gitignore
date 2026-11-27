@@ -1,0 +1,32 @@
+
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+
+# Node / React
+**/node_modules/
+**/build/
+**/coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/application.properties
+**/application.yml
+**/application.yaml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
